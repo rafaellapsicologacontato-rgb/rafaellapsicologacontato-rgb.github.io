@@ -58,6 +58,10 @@
 .faq summary{cursor:pointer;font-weight:600;font-size:16px}
 .faq p{color:var(--soft);margin-top:10px;font-size:15px}
 .hidden{display:none}
+.start{width:100%;max-width:760px;border-collapse:collapse;margin-top:24px;background:var(--card);border-radius:18px;overflow:hidden}
+.start th{background:var(--green);color:#FBF6EF;text-align:left;padding:12px 16px;font-size:14px}
+.start td{padding:12px 16px;border-top:1px solid var(--line);font-size:15px}
+.start td:last-child{color:var(--green);font-weight:600;font-size:14px}
 .clogo{height:46px;width:auto;display:block}
 header .clogo{height:40px}
 .hero-logo{height:64px;margin-bottom:14px}
@@ -88,7 +92,7 @@ header .clogo{height:40px}
 .price .big small.per{font-size:22px;color:#DCEBE7;margin:0 0 0 4px}
 .guar{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.1);border-radius:16px;padding:12px 16px;margin-top:18px;font-size:14px;color:#FBF6EF}
 .guar span{font-size:26px}
-@media (max-width:860px){.obvio,.fit{grid-template-columns:1fr}}
+@media (max-width:860px){.obvio,.fit{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
@@ -101,7 +105,7 @@ header .clogo{height:40px}
   <div>
     <div class="k">Para pais de pré-adolescentes e adolescentes</div>
     <h1>Seu filho cresceu. <em>O manual não veio junto.</em></h1>
-    <p class="sub">Vídeos de até 3 minutos que explicam o que está por trás do comportamento do seu filho e o que você pode fazer em casa. Rápidos e práticos, mas que dão uma luz de verdade.</p>
+    <p class="sub">Você não precisa de mais informação sobre adolescência. Precisa saber por onde começar com o seu filho. Vídeos de até 3 minutos que mostram o que olhar, o que deixar de lado e o que fazer em casa nesta semana.</p>
     <div class="date">Menos de R$1,25 por dia · acesso por 1 ano · 1 módulo por semana no primeiro mês</div>
     <div class="ctas" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
       <a class="btn" href="https://pay.hub.la/96qPTTPTfT1SNiDzxaO6" target="_blank" rel="noopener">Quero entrar no Clube</a>
@@ -131,16 +135,32 @@ header .clogo{height:40px}
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <div class="k">O óbvio que ninguém te conta</div>
-  <h2>Não falta amor na sua casa. Falta entender o que está por trás.</h2>
-  <p class="lead">A maioria dos pais recebe dois tipos de ajuda: teoria demais, que ninguém tem tempo de ler, ou fórmula pronta, que não funciona com o seu filho. O Clube faz diferente.</p>
-  <div class="obvio">
-    <div><h3>Primeiro, você entende</h3><p>Cada vídeo explica, em linguagem simples, o que acontece no cérebro e no comportamento do seu filho naquela situação. Quando você entende, para de levar para o lado pessoal.</p></div>
-    <div><h3>Depois, você testa</h3><p>Cada vídeo termina com uma coisa para você experimentar em casa na mesma semana. Sem receita mágica: possibilidades que você adapta à sua família.</p></div>
+  <div class="k">O que falta não é informação</div>
+  <h2>Você já leu dicas demais. O que falta é direção.</h2>
+  <p class="lead">Internet, vídeos e inteligência artificial dão mil respostas em segundos. O difícil é saber qual delas serve para o seu filho, agora. O Clube não é mais um lugar para acumular conteúdo. É um caminho curto, escolhido por quem vê essas situações todos os dias no consultório.</p>
+  <div class="obvio" style="grid-template-columns:repeat(3,1fr)">
+    <div><h3>O que olhar</h3><p>O que pode estar por trás do comportamento, em linguagem simples. Quando você entende, para de levar para o lado pessoal.</p></div>
+    <div><h3>O que deixar de lado</h3><p>Nem toda dica serve para a sua casa. Eu te digo o que pode parar de fazer e quando algo é fase ou merece atenção.</p></div>
+    <div><h3>Um passo por semana</h3><p>Cada vídeo termina com uma coisa para experimentar em casa. Sem receita pronta: um passo que você adapta à sua família.</p></div>
   </div>
 </div></section>
 
-<section class="sec alt" id="dentro"><div class="wrap">
+<section class="sec alt"><div class="wrap">
+  <div class="k">Comece por aqui</div>
+  <h2>Qual é a situação na sua casa hoje?</h2>
+  <p class="lead">Você não precisa assistir tudo de uma vez. Escolha a situação e comece pela aula indicada.</p>
+  <table class="start">
+    <tr><th>Se na sua casa…</th><th>Comece por</th></tr>
+    <tr><td>A porta do quarto vive fechada</td><td>Módulo 1 · A porta fechada</td></tr>
+    <tr><td>Toda conversa termina em “você não me entende!”</td><td>Módulo 1 · “Você não me entende!”</td></tr>
+    <tr><td>Ele só responde com grosseria</td><td>Módulo 1 · Só responde com grosseria</td></tr>
+    <tr><td>É só quarto e celular, até de madrugada</td><td>Módulo 1 · Só quarto e celular</td></tr>
+    <tr><td>Ele diz que “foi só zoeira”, mas você desconfia</td><td>Módulo 2 · Bullying ou briga comum?</td></tr>
+    <tr><td>Dor de barriga toda segunda antes da escola</td><td>Módulo 3 · Fase ou sinal de algo maior?</td></tr>
+  </table>
+</div></section>
+
+<section class="sec" id="dentro"><div class="wrap">
   <div class="k">O que tem dentro</div>
   <h2>Um módulo novo por semana no primeiro mês</h2>
   <p class="lead">Você entra e recebe o Módulo 1. Na semana seguinte, o Módulo 2. Na outra, o Módulo 3. Depois, um módulo novo por mês, com outro tema da adolescência. Todos com vídeos de até 3 minutos.</p>
@@ -168,11 +188,11 @@ header .clogo{height:40px}
     <div><span class="ic">🎬</span><b>Vídeos de até 3 min</b><p>Direto ao ponto. Dá para assistir no intervalo do trabalho.</p></div>
     <div><span class="ic">📄</span><b>Apostila</b><p>Cada módulo tem uma apostila para baixar, com o resumo de cada aula.</p></div>
     <div><span class="ic">✍️</span><b>Atividade da semana</b><p>Uma prática por aula, para sair da teoria e testar em casa.</p></div>
-    <div><span class="ic">🗓️</span><b>Sempre tem novidade</b><p>1 módulo por semana no primeiro mês e, depois, 1 por mês.</p></div>
+    <div><span class="ic">🗓️</span><b>Sem se perder</b><p>Pouco conteúdo de cada vez: 1 módulo por semana no primeiro mês e, depois, 1 por mês.</p></div>
   </div>
 </div></section>
 
-<section class="sec"><div class="wrap">
+<section class="sec alt"><div class="wrap">
   <div class="k">É para você?</div>
   <h2>O Clube foi feito para quem…</h2>
   <div class="fit">
@@ -188,7 +208,7 @@ header .clogo{height:40px}
   </div>
 </div></section>
 
-<section class="sec alt"><div class="wrap about-c">
+<section class="sec"><div class="wrap about-c">
   <img src="img/rafa.jpg" alt="Rafaella Silva, psicóloga">
   <div>
     <div class="k">Quem conduz o Clube</div>
@@ -212,6 +232,7 @@ header .clogo{height:40px}
       <p style="margin-top:20px"><a class="btn" href="https://pay.hub.la/96qPTTPTfT1SNiDzxaO6" target="_blank" rel="noopener" style="background:#FBF6EF;color:var(--green);border-color:#FBF6EF">Quero entrar no Clube</a></p>
     </div>
     <ul>
+      <li>Um “comece por aqui” para cada situação, para você não se perder</li>
       <li>Primeiro mês: 3 módulos, um por semana (adolescência, bullying e ansiedade)</li>
       <li>Depois: 1 módulo novo por mês, durante o seu ano de acesso</li>
       <li>Vídeos de até 3 minutos, direto ao ponto</li>
@@ -236,7 +257,7 @@ header .clogo{height:40px}
 <section class="sec alt" id="comprar"><div class="wrap" style="text-align:center">
   <div style="display:flex;justify-content:center;margin-bottom:14px"><span class="brand big"><img src="img/logo-mini-queridos.png" alt=""><span class="wordmark big"><small>CLUBE DOS</small><b>Mini Queridos</b></span></span></div>
   <h2>A próxima conversa com o seu filho pode ser diferente.</h2>
-  <p class="lead" style="margin:0 auto 24px">Por menos de R$1,25 por dia, você entende o que está por trás e sabe o que fazer. Entre hoje e receba o primeiro módulo agora.</p>
+  <p class="lead" style="margin:0 auto 24px">Por menos de R$1,25 por dia, você para de procurar resposta em todo lugar e sabe por onde começar. Entre hoje e receba o primeiro módulo agora.</p>
   <a class="btn" href="https://pay.hub.la/96qPTTPTfT1SNiDzxaO6" target="_blank" rel="noopener">Quero entrar no Clube</a>
   <p class="inst">Pagamento seguro pela Hubla · acesso por 1 ano</p>
 </div></section>
