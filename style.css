@@ -140,3 +140,8 @@ footer .disc{font-size:12.5px;max-width:520px;margin-top:6px}
 .teaser h2{color:#FBF6EF;font-size:clamp(22px,3vw,28px);margin:8px 0 4px}
 .teaser p{color:#DCEBE7;font-size:15px}
 @media (max-width:820px){.clube{grid-template-columns:1fr;padding:26px}.teaser{padding:24px}}
+
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand img{height:40px;width:auto}
+.wordmark{display:flex;flex-direction:column;line-height:1;text-decoration:none}
+.wordmark small{font-family:Poppins,sans-serif;font-size:10px;letter-spacing:.2em;color:var(--rose);font-weight:600;text-transform:uppercase}
+.wordmark b{font-family:Lora,serif;font-size:22px;color:var(--ink);font-weight:600;margin-top:3px}
