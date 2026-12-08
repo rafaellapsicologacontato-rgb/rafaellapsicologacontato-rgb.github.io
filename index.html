@@ -1,75 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mini Queridos · Rafaella Silva, psicóloga</title>
-<meta name="description" content="Rafaella Silva, psicóloga (CRP 22/07292). Eu traduzo o comportamento do seu mini querido na passagem da infância para a pré-adolescência Clube, materiais e atendimento em São Luís (MA).">
+<meta name="description" content="Rafaella Silva, psicóloga (CRP 22/07292), traduz o comportamento do seu mini querido na passagem da infância para a pré-adolescência. Clube, guia grátis e material em PDF.">
+<link rel="icon" href="img/logo-mini-queridos.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap">
-  <a href="index.html" class="brand"><img src="img/logo-mini-queridos.png" alt=""><span class="wordmark"><small>Rafaella Silva · Psicóloga</small><b>Mini Queridos</b></span></a>
-  <nav><a class="on" href="index.html">Início</a><a href="clube.html">Clube</a><a href="produtos.html">Materiais</a><a href="fale-comigo.html">Fale comigo</a></nav>
+<header class="topo"><div class="wrap">
+  <a class="marca" href="index.html"><img src="img/logo-mini-queridos.png" alt=""><span><b>Mini Queridos</b><small>Rafaella Silva, psicóloga</small></span></a>
+  <nav class="menu" aria-label="Principal"><a href="clube.html">O Clube</a><a href="guia.html">Guia grátis</a><a href="produtos.html">Material em PDF</a><a class="btn pequeno" href="https://pay.hub.la/96qPTTPTfT1SNiDzxaO6" target="_blank" rel="noopener">Entrar no Clube</a></nav>
 </div></header>
-
-<section class="hero"><div class="wrap grid">
+<main>
+<section class="abertura"><div class="wrap">
   <div>
-    <div class="k">Comportamento infantil · CRP 22/07292</div>
-    <h1>Ele ainda é <em>mini</em>. Mas já não é tão criança.</h1>
-    <p class="sub">Eu traduzo o comportamento do seu mini querido na passagem da infância para a pré-adolescência: o que ele está tentando dizer e por onde você pode começar. Sem fórmula pronta.</p>
-    <div class="ctas">
-      <a class="btn" href="clube.html">Conhecer o Clube</a>
-      <a class="btn ghost" href="produtos.html">Ver os materiais</a>
-    </div>
+    <h1>Ele ainda é mini. Mas já não é tão criança.</h1>
+    <p class="lead">Eu traduzo o comportamento do seu mini querido na passagem da infância para a pré-adolescência: o que ele está tentando dizer e por onde você pode começar.</p>
+    <div class="acoes"><a class="btn claro" href="clube.html">Conhecer o Clube</a><a class="btn linha" href="guia.html">Baixar o guia grátis</a></div>
+    <p class="nota">Rafaella Silva, psicóloga, CRP 22/07292. Sem fórmula pronta.</p>
   </div>
-  <div class="badge-card">
-    <div class="name">Rafaella Silva</div>
-    <div class="role">Psicóloga · CRP 22/07292 · São Luís (MA)</div>
-    <ul>
-      <li>Comportamento na passagem da infância para a pré-adolescência</li>
-        <li>Amizades, emoções, escola e família</li>
-      <li>Terapia Cognitivo-Comportamental</li>
-      <li>Atendimento presencial no Turu, em São Luís</li>
-    </ul>
+  <div class="tradutor">
+  <h2>Tradução de mini querido</h2>
+  <p class="dica">Toque no que o seu filho anda fazendo.</p>
+  <div class="chips" role="group" aria-label="Comportamentos"><button type="button" class="chip" aria-pressed="true" data-i="0">Bate a porta do quarto</button><button type="button" class="chip" aria-pressed="false" data-i="1">“Ninguém gosta de mim”</button><button type="button" class="chip" aria-pressed="false" data-i="2">Responde atravessado a qualquer pedido</button><button type="button" class="chip" aria-pressed="false" data-i="3">Tem vergonha de você na frente dos amigos</button><button type="button" class="chip" aria-pressed="false" data-i="4">Dor de barriga toda segunda</button><button type="button" class="chip" aria-pressed="false" data-i="5">Mente sobre a lição de casa</button></div>
+  <dl class="verbete" aria-live="polite">
+    <div><dt>O que ele faz</dt><dd id="t-faz">Bate a porta do quarto</dd></div>
+    <div class="diz"><dt>O que pode estar dizendo</dt><dd id="t-diz">Preciso de um espaço que seja só meu.</dd></div>
+    <div class="passo"><dt>Por onde começar</dt><dd id="t-passo">Bata antes de entrar. E puxe conversa nos momentos lado a lado, como no carro ou na cozinha.</dd></div>
+  </dl>
+  <p class="aviso">Cada criança é única. Isto é um ponto de partida, não um diagnóstico.</p>
+</div>
+<script>
+(function(){var T=[["Bate a porta do quarto", "Preciso de um espaço que seja só meu.", "Bata antes de entrar. E puxe conversa nos momentos lado a lado, como no carro ou na cozinha."], ["“Ninguém gosta de mim”", "Fui deixado de fora, e isso dói de verdade.", "Não diga que é bobagem. Pergunte o que aconteceu antes de oferecer qualquer solução."], ["Responde atravessado a qualquer pedido", "Estou sentindo tudo no volume máximo e ainda não sei abaixar.", "Espere a poeira baixar. Corrija depois, com calma e em particular."], ["Tem vergonha de você na frente dos amigos", "Estou descobrindo quem eu sou fora de casa.", "Combine antes: “na frente dos seus amigos, um tchau basta?”"], ["Dor de barriga toda segunda", "Alguma coisa na escola está me preocupando.", "Observe o padrão por duas semanas e leve ao pediatra antes de tirar conclusões."], ["Mente sobre a lição de casa", "Tenho medo de decepcionar você.", "Deixe contar a verdade mais seguro do que esconder: escute primeiro, combine a consequência depois."]];
+var b=document.querySelectorAll('.chip');b.forEach(function(x){x.addEventListener('click',function(){
+b.forEach(function(y){y.setAttribute('aria-pressed','false')});x.setAttribute('aria-pressed','true');
+var t=T[+x.dataset.i];document.getElementById('t-faz').textContent=t[0];document.getElementById('t-diz').textContent=t[1];document.getElementById('t-passo').textContent=t[2];})})})();
+</script>
+</div></section>
+
+<section class="secao"><div class="wrap">
+  <h2>Por onde você quer começar?</h2>
+  <p class="lead">Três jeitos de entender melhor o seu filho, do mais rápido ao mais completo.</p>
+  <div class="caminhos">
+    <a class="caminho clube" href="clube.html">
+      <div><h3 style="font-size:32px">Clube dos Mini Queridos</h3>
+      <p style="margin-top:12px">Aulas de até 3 minutos, organizadas por situação. Você aprende o que observar, o que deixar de lado e qual passo dar em casa nesta semana.</p>
+      <ul class="mods-lista"><li>Do outro lado da porta</li><li>Nem criança, nem adolescente</li><li>Quando o alarme não desliga</li><li>Em breve: amizades e solidão</li></ul></div>
+      <div><p class="preco" style="color:var(--trigo)">Menos de R$1,25 por dia, com 1 ano de acesso</p><span class="ir">Conhecer o Clube</span></div>
+    </a>
+    <a class="caminho guia" href="guia.html">
+      <h3>Guia de bolso: o que dizer na hora da crise</h3>
+      <p>Seis situações difíceis, com o que dizer, o que evitar e o que fazer depois.</p>
+      <span class="ir">Baixar grátis</span>
+    </a>
+    <a class="caminho pdf" href="produtos.html">
+      <h3>Comunicação com filhos pré-adolescentes</h3>
+      <p>Materiais em PDF para as conversas difíceis do dia a dia.</p>
+      <p class="preco">R$27</p>
+      <span class="ir">Ver o material</span>
+    </a>
   </div>
 </div></section>
 
-<section class="block" id="clube"><div class="wrap">
-  <div class="clube">
-    <div>
-      <span class="tag" style="background:var(--mustard);color:var(--ink)">Aberto</span>
-      <h2>Clube dos Mini Queridos</h2>
-      <p>Vídeos de até 3 minutos, com uma psicóloga, para pais de mini queridos que já não são tão crianças. Acesso por 1 ano por menos de R$1,25 por dia.</p>
-      <p style="margin-top:14px"><a class="btn rose" href="clube.html">Conhecer o Clube</a></p>
-    </div>
-  </div>
-</div></section>
-
-<section class="block alt"><div class="wrap" style="text-align:center">
-  <div class="head" style="margin:0 auto 22px"><div class="k">Psicoterapia</div><h2>Atendimento presencial em São Luís</h2>
-  <p>No Turu, em São Luís, para crianças, adolescentes e famílias. Tudo começa com uma conversa inicial gratuita.</p></div>
-  <a class="btn" href="fale-comigo.html">Fale comigo e me conheça</a>
-</div></section>
-
-<section class="block"><div class="wrap about">
+<section class="secao menta"><div class="wrap sobre">
+  <img src="img/rafa.jpg" alt="Rafaella Silva, psicóloga">
   <div>
-    <div class="k">Sobre mim</div>
-    <h2 style="font-size:clamp(28px,4vw,38px);margin:10px 0 18px">Oi, eu sou a Rafa.</h2>
-    <p>Sou psicóloga e faço <b>mais de 90 atendimentos por mês</b> com crianças, pré-adolescentes e suas famílias. Trabalho com a <b>Terapia Cognitivo-Comportamental</b> e tenho capacitação em manejo de birras e em linguagem e fala.</p>
+    <h2>Oi, eu sou a Rafa.</h2>
+    <div style="margin-top:20px"><p>Sou psicóloga e faço <b>mais de 90 atendimentos por mês</b> com crianças, pré-adolescentes e suas famílias.</p>
     <p>Escolhi me dedicar à passagem da infância para a pré-adolescência porque é a fase de que menos se fala. É quando a falta de amigos, a vergonha e as dificuldades da escola começam a pesar muito na cabeça deles, e os pais nem sempre conseguem ler o que está acontecendo.</p>
-      <p>No consultório, percebi que muitos pais não precisam de mais teoria. Precisam entender o que está acontecendo e saber o que dizer na hora difícil. É isso que eu levo para os atendimentos e para os materiais.</p>
-  </div>
-  <div>
-    <img src="img/rafa.jpg" alt="Rafaella Silva, psicóloga" style="border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%;max-width:340px;margin-bottom:24px">
-    <p class="quote">“Não existe fórmula pronta. Existe entender o seu filho e escolher, cada vez mais, como responder.”</p>
-    <p style="margin-top:28px"><a class="btn ghost" href="https://www.instagram.com/rafaellaralynson/" target="_blank" rel="noopener">@rafaellaralynson no Instagram</a></p>
+    <p>Muitas respostas que os pais procuram são óbvias para quem está dentro do consultório. Para quem está no meio da briga, no fim de um dia cansativo, não são. O meu trabalho é contar esse óbvio, com calma e sem fórmula pronta.</p></div>
+    <p class="citacao">“Todo comportamento de mini querido tem um motivo.”</p>
+    <p class="assin"><a href="https://www.instagram.com/rafaellaralynson/" target="_blank" rel="noopener">Me acompanhe no Instagram</a></p>
   </div>
 </div></section>
-
-<footer><div class="wrap">
-  <div><b style="color:var(--ink)">Rafaella Silva</b> · Psicóloga · CRP 22/07292<div class="disc">Os materiais são educativos e não substituem avaliação nem acompanhamento psicológico. Em caso de urgência, ligue para o CVV (188) ou o SAMU (192).</div></div>
-  <div><a href="produtos.html">Materiais</a> · <a href="fale-comigo.html">Fale comigo</a></div>
+</main>
+<footer class="rodape"><div class="wrap">
+  <div><b>Mini Queridos</b> · Rafaella Silva · Psicóloga · CRP 22/07292<br>Conteúdo educativo. Não substitui avaliação nem acompanhamento psicológico.<br>Em caso de urgência: CVV 188 · SAMU 192.</div>
+  <nav aria-label="Rodapé"><a href="clube.html">O Clube</a><a href="guia.html">Guia grátis</a><a href="produtos.html">Material em PDF</a><a href="https://www.instagram.com/rafaellaralynson/" target="_blank" rel="noopener">Instagram</a></nav>
 </div></footer>
 </body>
 </html>
